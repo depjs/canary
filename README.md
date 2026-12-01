@@ -10,30 +10,30 @@ compares it side by side with npm, pnpm, and yarn.
 
 Install time per scenario — {cold, warm} cache × {without, with} lockfile (median of 5 runs each, fastest per row in ${\color{green}\textsf{green}}$). dep keeps no cache by design, so its warm and cold times measure the same work.
 
-| fixture | cache | lockfile | npm 12.2.3 | pnpm 12.23.0 | yarn 4.19.0 | dep 1.5.8 |
+| fixture | cache | lockfile | npm 12.2.3 | pnpm 12.25.1 | yarn 4.19.0 | dep 1.5.8 |
 | --- | --- | --- | --- | --- | --- | --- |
-| express | cold | no | 1.7s | ${\color{green}\textsf{0.2s}}$ | 0.8s | 0.6s |
-|  | cold | yes | 0.9s | ${\color{green}\textsf{0.1s}}$ | 0.7s | 0.4s |
-|  | warm | no | 0.9s | ${\color{green}\textsf{0.1s}}$ | 0.5s | 0.6s |
-|  | warm | yes | 0.6s | ${\color{green}\textsf{0.1s}}$ | 0.3s | 0.4s |
-| jest | cold | no | 5.6s | ${\color{green}\textsf{0.6s}}$ | 3.9s | 20.0s |
-|  | cold | yes | 2.2s | ${\color{green}\textsf{0.5s}}$ | 2.4s | 19.6s |
-|  | warm | no | 2.6s | ${\color{green}\textsf{0.3s}}$ | 1.9s | 20.6s |
-|  | warm | yes | 1.5s | ${\color{green}\textsf{0.2s}}$ | 1.3s | 18.8s |
-| next | cold | no | 6.3s | ${\color{green}\textsf{1.9s}}$ | 9.6s | 2.6s |
-|  | cold | yes | 3.7s | ${\color{green}\textsf{1.6s}}$ | 7.7s | ${\color{green}\textsf{1.6s}}$ |
-|  | warm | no | 4.2s | ${\color{green}\textsf{0.2s}}$ | 3.5s | 2.5s |
-|  | warm | yes | 3.4s | ${\color{green}\textsf{0.1s}}$ | 3.1s | 1.6s |
-| react | cold | no | 1.1s | ${\color{green}\textsf{0.2s}}$ | 1.1s | 0.3s |
-|  | cold | yes | 0.5s | ${\color{green}\textsf{0.2s}}$ | 0.6s | ${\color{green}\textsf{0.2s}}$ |
-|  | warm | no | 0.7s | ${\color{green}\textsf{0.1s}}$ | 0.5s | 0.3s |
-|  | warm | yes | 0.4s | ${\color{green}\textsf{0.0s}}$ | 0.3s | 0.2s |
-| vite | cold | no | 2.6s | ${\color{green}\textsf{0.3s}}$ | 3.3s | 0.7s |
-|  | cold | yes | 0.6s | ${\color{green}\textsf{0.3s}}$ | 1.3s | ${\color{green}\textsf{0.3s}}$ |
-|  | warm | no | 0.9s | ${\color{green}\textsf{0.1s}}$ | 0.8s | 0.7s |
-|  | warm | yes | 0.4s | ${\color{green}\textsf{0.0s}}$ | 0.5s | 0.4s |
+| express | cold | no | 1.8s | ${\color{green}\textsf{0.2s}}$ | 1.2s | 0.4s |
+|  | cold | yes | 0.8s | ${\color{green}\textsf{0.2s}}$ | 0.9s | 0.3s |
+|  | warm | no | 0.7s | ${\color{green}\textsf{0.1s}}$ | 0.7s | 0.4s |
+|  | warm | yes | 0.5s | ${\color{green}\textsf{0.1s}}$ | 0.4s | 0.2s |
+| jest | cold | no | 7.4s | ${\color{green}\textsf{0.7s}}$ | 3.4s | 20.3s |
+|  | cold | yes | 3.1s | ${\color{green}\textsf{0.5s}}$ | 2.1s | 20.0s |
+|  | warm | no | 3.5s | ${\color{green}\textsf{0.3s}}$ | 1.6s | 19.8s |
+|  | warm | yes | 2.2s | ${\color{green}\textsf{0.2s}}$ | 1.1s | 18.9s |
+| next | cold | no | 7.1s | ${\color{green}\textsf{1.5s}}$ | 8.8s | 2.7s |
+|  | cold | yes | 4.6s | ${\color{green}\textsf{1.5s}}$ | 7.0s | 1.8s |
+|  | warm | no | 5.1s | ${\color{green}\textsf{0.2s}}$ | 3.9s | 2.7s |
+|  | warm | yes | 4.1s | ${\color{green}\textsf{0.1s}}$ | 3.4s | 1.8s |
+| react | cold | no | 1.2s | ${\color{green}\textsf{0.1s}}$ | 1.1s | 0.5s |
+|  | cold | yes | 0.4s | ${\color{green}\textsf{0.1s}}$ | 0.5s | 0.2s |
+|  | warm | no | 0.5s | ${\color{green}\textsf{0.1s}}$ | 0.4s | 0.4s |
+|  | warm | yes | 0.3s | ${\color{green}\textsf{0.0s}}$ | 0.3s | 0.2s |
+| vite | cold | no | 3.2s | ${\color{green}\textsf{0.3s}}$ | 3.4s | 0.9s |
+|  | cold | yes | 1.0s | ${\color{green}\textsf{0.3s}}$ | 1.4s | 0.5s |
+|  | warm | no | 1.4s | ${\color{green}\textsf{0.1s}}$ | 0.9s | 0.9s |
+|  | warm | yes | 0.7s | ${\color{green}\textsf{0.1s}}$ | 0.5s | 0.4s |
 
-Last run: [2026-11-23 20:28:46 UTC](https://github.com/depjs/canary/actions/runs/45258553389)
+Last run: [2026-12-01 02:48:17 UTC](https://github.com/depjs/canary/actions/runs/46562938462)
 
 <!-- results:end -->
 
